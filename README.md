@@ -1,5 +1,9 @@
 # ArbGraph
 
+This work was conducted at <a href="https://github.com/RUCAIBox"><strong>RUC AI Box</strong></a>, Renmin University of China.
+
+The project repository under RUC AI Box is available at [RUCAIBox/ArbGraph](https://github.com/RUCAIBox/ArbGraph).
+
 This repository provides a reference implementation of the core ArbGraph pipeline, a conflict-aware evidence arbitration framework for long-form retrieval-augmented generation.
 
 The implementation includes query-aware claim processing, evidence graph construction with Support and Contradiction relations, iterative credibility arbitration, and final response generation from the credibility-filtered claim set.
